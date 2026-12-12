@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **QPST Tool** for Windows.
-
-<p align="center">
-  <a href="https://qpst.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-QPST%20Tool-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download QPST Tool">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Descargar QPST Tool** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[qpst.kolmods.com](https://qpst.kolmods.com/)** |
-| **Full URL** | `https://qpst.kolmods.com/` |
+| **Direct link** | **[Download](https://dhayusrdxxh.bektronix.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — qpst.kolmods.com](https://qpst.kolmods.com/)** (link above)
+1. Open **[Install](https://dhayusrdxxh.bektronix.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://qpst.kolmods.com/"><strong>⬇ Download QPST Tool now</strong></a></p>
-
----
 
 ## About
 
